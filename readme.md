@@ -1,5 +1,7 @@
 BioLock
 
+ps - I don't release what I don't use, every build here was actively tested on my own Fairphone gen 6+ running /e/OS (including an earlier test build that almost soft-bricked my screen before I fixed it).
+
 Offline, open-source Android app locker that uses only your fingerprint. No backup PINs, no setup passwords, no fallback keypads.
 If a fingerprint scan fails, gets canceled, or someone hits Back, BioLock immediately triggers DevicePolicyManager.lockNow() to shut off your screen and kick the phone straight back to your main lock screen. BioLock also locks itself every time it opens.
 
