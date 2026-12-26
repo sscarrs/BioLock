@@ -1,5 +1,7 @@
 BioLock
 
+use BioLockerv1 if on an standard android os
+
 ps - I don't release what I don't use, every build here was actively tested on my own Fairphone gen 6+ running /e/OS (including an earlier test build that almost soft-bricked my screen before I fixed it).
 
 Offline, open-source Android app locker that uses only your fingerprint. No backup PINs, no setup passwords, no fallback keypads.
